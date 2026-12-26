@@ -1,0 +1,65 @@
+[
+  {
+    "txn_id": "TXN-001",
+    "date": "2026-12-01",
+    "provider": "  mtn momo ",
+    "description": "rolex and chapati supper",
+    "type": "Expense",
+    "amount_ugx": "4,500",
+    "fee_ugx": "0"
+  },
+  {
+    "txn_id": "TXN-002",
+    "date": "02/12/2026",
+    "provider": "Airtel Money",
+    "description": "boda boda to kampala",
+    "type": "expense",
+    "amount_ugx": "6000",
+    "fee_ugx": null
+  },
+  {
+    "txn_id": "TXN-001",
+    "date": "2026-12-01",
+    "provider": "  mtn momo ",
+    "description": "rolex and chapati supper",
+    "type": "Expense",
+    "amount_ugx": "4,500",
+    "fee_ugx": "0"
+  },
+  {
+    "txn_id": "TXN-003",
+    "date": "2026-12-03",
+    "provider": "MTN MoMo",
+    "description": "monthly freelance payout",
+    "type": "Income",
+    "amount_ugx": "250,000",
+    "fee_ugx": "0"
+  },
+  {
+    "txn_id": "TXN-004",
+    "date": "2026-12-05",
+    "provider": "airtel money",
+    "description": "weekly data bundle 5GB",
+    "type": "Expense",
+    "amount_ugx": "-15000",
+    "fee_ugx": "500"
+  },
+  {
+    "txn_id": "TXN-005",
+    "date": "invalid_date",
+    "provider": "MTN MoMo",
+    "description": "lunch chicken and chips",
+    "type": "EXPENSE",
+    "amount_ugx": null,
+    "fee_ugx": "300"
+  },
+  {
+    "txn_id": "TXN-006",
+    "date": "2026-12-08",
+    "provider": "Airtel Money",
+    "description": "taxi fare from town",
+    "type": "Expense",
+    "amount_ugx": "3,000",
+    "fee_ugx": null
+  }
+]
